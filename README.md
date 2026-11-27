@@ -64,5 +64,3 @@ Output files keep the name of the DLG they came from. A summary line is printed 
 - **Bond orders are guessed.** PDBQT has no explicit bond orders, so Open Babel infers them. Aromatic rings and charged groups can come out wrong. For cleaner chemistry, rebuild the ligands with a template (for example Meeko or RDKit, using your original ligand structures).
 - **Binding energies are not written into the SDF files.** They are only used to choose the best pose and are printed in the console.
 - Designed for AutoDock 4 `.dlg` files. AutoDock Vina output uses a different format.
-Add a license of your choice (for example MIT) as a `LICENSE` file.
- 
